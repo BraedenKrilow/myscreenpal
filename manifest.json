@@ -1,0 +1,9 @@
+{
+  "name": "MyScreenPal — Attention & Screen Time Tracker",
+  "short_name": "MyScreenPal",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#090d16",
+  "description": "MyFitnessPal-style screen time macro tracker with periodic focus check-ins and AI Coach."
+}
